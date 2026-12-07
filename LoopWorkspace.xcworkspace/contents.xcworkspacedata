@@ -88,6 +88,9 @@
       location = "group:dexcom-share-client-swift/ShareClient.xcodeproj">
    </FileRef>
    <FileRef
+      location = "group:xdrip-client-swift/xDripClient.xcodeproj">
+   </FileRef>
+   <FileRef
       location = "group:AmplitudeService/AmplitudeService.xcodeproj">
    </FileRef>
    <FileRef
@@ -125,6 +128,12 @@
    </FileRef>
    <FileRef
       location = "group:G7SensorKit/G7SensorKit.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:AidexCGMKit/AidexCGMKit.xcodeproj">
+   </FileRef>
+   <FileRef
+      location = "group:OttaiCGMKit/OttaiCGMKit.xcodeproj">
    </FileRef>
    <FileRef
       location = "group:LibreTransmitter/LibreTransmitter.xcodeproj">
