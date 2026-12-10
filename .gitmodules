@@ -73,3 +73,6 @@
 	path = OttaiCGMKit
 	url = https://github.com/kadet11415/OttaiCGMKit.git
 	branch = main
+[submodule "DanaKit"]
+	path = DanaKit
+	url = https://github.com/bastiaanv/DanaKit
