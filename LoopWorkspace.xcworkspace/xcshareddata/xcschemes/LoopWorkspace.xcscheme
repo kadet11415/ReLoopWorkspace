@@ -322,7 +322,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "C17F511C291EACCD00555EB5"
+               BlueprintIdentifier = "9596D0BF48CEFF863B751FD6"
                BuildableName = "OttaiCGMKitPlugin.loopplugin"
                BlueprintName = "OttaiCGMKitPlugin"
                ReferencedContainer = "container:OttaiCGMKit/OttaiCGMKit.xcodeproj">
@@ -336,7 +336,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "C17F511C291EACCD00555EB5"
+               BlueprintIdentifier = "DF6D1454E06CDC6097CE1EF8"
                BuildableName = "AidexCGMKitPlugin.loopplugin"
                BlueprintName = "AidexCGMKitPlugin"
                ReferencedContainer = "container:AidexCGMKit/AidexCGMKit.xcodeproj">
@@ -559,7 +559,7 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "C17F50CD291EAC3800555EB5"
+               BlueprintIdentifier = "F575F22D4AD4458F1E22FDB9"
                BuildableName = "OttaiCGMKitTests.xctest"
                BlueprintName = "OttaiCGMKitTests"
                ReferencedContainer = "container:OttaiCGMKit/OttaiCGMKit.xcodeproj">
@@ -569,7 +569,7 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "C17F50CD291EAC3800555EB5"
+               BlueprintIdentifier = "D182EE54337FE1EE5D1F6797"
                BuildableName = "AidexCGMKitTests.xctest"
                BlueprintName = "AidexCGMKitTests"
                ReferencedContainer = "container:AidexCGMKit/AidexCGMKit.xcodeproj">
